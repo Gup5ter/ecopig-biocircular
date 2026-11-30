@@ -8,9 +8,9 @@ Proyecto de **Ciencia de Datos para Negocios y Economía Circular** enfocado en 
 * **Enfoque de negocio y normativa:** Evaluación de simulación de **Monte Carlo** ($100{,}000$ iteraciones, percentiles 50 y 95), punto de equilibrio ($7{,}102\text{ kg/mes}$ de pellets) y marco regulatorio/operativo (**NOM-001-SEMARNAT**, **NOM-052-SEMARNAT**, **LGEC**, **SAS/RESICO**).
 
 ## Estructura del repositorio
-* `notebooks/` — Modelo base de estimación de estiércol en Python (`pandas`, `scikit-learn`) a partir de variables zootécnicas y climáticas.
+* `Codigo_Prototipico.ipynb` — Modelo base de estimación de estiércol en Python (`pandas`, `scikit-learn`) a partir de variables zootécnicas y climáticas.
 * `docs/` — Reporte técnico del proyecto (`Reporte Tecnico e investigacion Puerquitos_PP FINAL.pdf`).
-* `dashboard/` — Interfaz web interactiva (`index.html`) con visualización de datos y métricas.
+* `dashboard/` — Interfaz web interactiva (`ecopig_completo (12).html`) con visualización de datos y métricas.
 
 > **Nota sobre material audiovisual:** Los videos promocionales y explicativos del proyecto se mantienen fuera de este repositorio por privacidad/resguardo de propiedad intelectual y por el peso de los archivos multimedia.
 
